@@ -1,4 +1,4 @@
-<p><small><sup>*</sup> Corresponding author</small></p>
+<p><small><sup class="corresponding-mark">*</sup> Corresponding author</small></p>
 
 {% assign accepted = site.publications | where_exp: "p", "p.status == 'accepted'" %}
 {% assign issued = site.publications | where_exp: "p", "p.status != 'accepted'" | sort: "date" | reverse %}

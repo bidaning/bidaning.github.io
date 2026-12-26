@@ -57,6 +57,16 @@ small, .small {
   font-size: $type-size-6;
 }
 
+/* The asterisk is already raised in the font. Keep its size in the legend. */
+sup.corresponding-mark {
+  top: 0;
+  margin-left: 0.04em;
+  font-family: Arial, sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #005e73;
+}
+
 p {
   margin-bottom: 1.3em;
 }

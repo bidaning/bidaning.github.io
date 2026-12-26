@@ -1,7 +1,7 @@
 {%- assign byline = include.item.authors | escape -%}
 {%- if include.item.corresponding_author and include.citation != true -%}
   {%- assign contact = include.item.corresponding_author | escape -%}
-  {%- assign marked = contact | append: '<sup title="Corresponding author">*</sup>' -%}
+  {%- assign marked = contact | append: '<sup class="corresponding-mark" title="Corresponding author">*</sup>' -%}
   {%- assign byline = byline | replace: contact, marked -%}
 {%- endif -%}
 {{- byline | replace: 'Bi, D.', '<strong>Bi, D.</strong>' -}}

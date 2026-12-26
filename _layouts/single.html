@@ -40,7 +40,7 @@ layout: default
           <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif page.collection == 'publications' and page.authors %}
           {% include publication-meta.html item=page %}
-          {% if page.corresponding_author %}<p><small><sup>*</sup> Corresponding author</small></p>{% endif %}
+          {% if page.corresponding_author %}<p><small><sup class="corresponding-mark">*</sup> Corresponding author</small></p>{% endif %}
           {% if page.title_zh %}<p lang="zh-Hans">{{ page.title_zh | escape }}</p>{% endif %}
         {% elsif page.venue and page.date %}
           <p>Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
