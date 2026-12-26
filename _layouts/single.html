@@ -20,7 +20,9 @@ layout: default
   <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
     {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
     {% if page.excerpt %}<meta itemprop="description" content="{{ page.excerpt | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
-    {% if page.date %}<meta itemprop="datePublished" content="{{ page.date | date: "%B %d, %Y" }}">{% endif %}
+    {% if page.collection == 'publications' and page.authors %}
+      {% if page.status != 'accepted' %}<meta itemprop="datePublished" content="{{ page.date | date: "%Y" }}">{% endif %}
+    {% elsif page.date %}<meta itemprop="datePublished" content="{{ page.date | date: "%B %d, %Y" }}">{% endif %}
     {% if page.modified %}<meta itemprop="dateModified" content="{{ page.modified | date: "%B %d, %Y" }}">{% endif %}
 
     <div class="page__inner-wrap">
@@ -36,6 +38,9 @@ layout: default
         
         {% if page.collection == 'teaching' %}
           <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
+        {% elsif page.collection == 'publications' and page.authors %}
+          {% include publication-meta.html item=page %}
+          {% if page.title_zh %}<p lang="zh-Hans">{{ page.title_zh | escape }}</p>{% endif %}
         {% elsif page.venue and page.date %}
           <p>Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif page.date %}
@@ -54,6 +59,14 @@ layout: default
 
       <section class="page__content" itemprop="text">
         {{ content }}
+        {% if page.collection == 'publications' and page.authors %}
+          <details>
+            <summary>Recommended citation</summary>
+            <p>{{ page.authors | escape }} ({% if page.status == 'accepted' %}accepted{% else %}{{ page.date | date: "%Y" }}{% endif %}).
+            {{ page.title | escape }}. <em>{{ page.venue | escape }}</em>{% if page.details %}, {{ page.details }}{% endif %}{% if page.title_zh %} (in Chinese){% endif %}.
+            {% if page.doi %}<a href="https://doi.org/{{ page.doi }}">https://doi.org/{{ page.doi }}</a>{% endif %}</p>
+          </details>
+        {% endif %}
         {% if page.link %}<div><a href="{{ page.link }}" class="btn">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
       </section>
 

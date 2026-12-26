@@ -1,12 +1,13 @@
 ---
-title: "Homogeneity and Sub-homogeneity Pursuit: Iterative Complement Clustering PCA"
+title: "Iterative Complement-clustering PCA: Uncovering latent industry structures in stock returns"
 collection: publications
 permalink: /publication/BCY
-excerpt: ' '
-date: 2022-03-01
-venue: 'arXiv preprint'
-paperurl: 'https://arxiv.org/abs/2203.06573'
-citation: 'Bi, D., Chang, L., & Yang, Y. (2022). Homogeneity and Sub-homogeneity Pursuit: Iterative Complement Clustering PCA. arXiv preprint arXiv:2203.06573.'
+date: 2025-10-01
+authors: "Bi, D., Chang, L., & Yang, Y."
+venue: "Economics Letters"
+details: "256, 112611"
+doi: "10.1016/j.econlet.2025.112611"
+arxiv: "2203.06573"
 ---
-[Download paper here](https://arxiv.org/pdf/2203.06573)
 
+Stock returns reflect both broad market movements and industry-specific risks. We use an iterative clustering procedure with principal component analysis to estimate both sources of variation and identify groups of stocks that share common risks.

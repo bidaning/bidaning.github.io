@@ -5,12 +5,13 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if author.googlescholar %}
-  You can also find my articles on <u><a href="{{author.googlescholar}}">my Google Scholar profile</a>.</u>
-{% endif %}
+[Jump to working papers](#working-papers)
 
-{% include base_path %}
+{% include publication-list.html %}
 
-{% for post in site.publications reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+## Working papers
+
+* Bi, D., Peng, Y., & Zhang, H. (2026). Pension Risk under Stochastic Demographic Dynamics: PAYG, Mixed Financing, and Delayed Retirement.
+* Bi, D., Xiao, J., Zhao, X., & Zeng, Y. (2025). Demographic Risk and Insurance Market Implications: Parity-Specific Modeling of China's Fertility Decline.
+* Wang, Z., Wu, Y., & Bi, D. (2025). [Spatial Modeling and Risk Zoning of Global Extreme Precipitation via Graph Neural Networks and r-Pareto Processes](https://arxiv.org/abs/2509.10362).
+* Bi, D., Zhao, X., Xiao, J., & Zeng, Y. (2025). Demographic Change and the Burden of Chronic Disease on Health Insurance: Projections and Scenario Analysis (in Chinese).

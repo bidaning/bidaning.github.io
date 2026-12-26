@@ -1,0 +1,22 @@
+{% assign accepted = site.publications | where_exp: "p", "p.status == 'accepted'" %}
+{% assign issued = site.publications | where_exp: "p", "p.status != 'accepted'" | sort: "date" | reverse %}
+{% assign papers = accepted | concat: issued %}
+{% assign last_group = "" %}
+{% for paper in papers %}
+{% assign group = paper.date | date: "%Y" %}
+{% if paper.status == "accepted" %}{% assign group = "Accepted" %}{% endif %}
+{% if include.compact %}
+<p>{{ paper.authors | escape }} ({{ group | downcase }}).
+<a href="{{ paper.url | relative_url }}">{{ paper.title | escape }}</a>.
+<em>{{ paper.venue | escape }}</em>{% if paper.details %}, {{ paper.details }}{% endif %}{% if paper.title_zh %} (in Chinese){% endif %}.</p>
+{% else %}
+{% if group != last_group %}
+<h2 class="archive__subtitle">{{ group }}</h2>
+{% assign last_group = group %}
+{% endif %}
+<article class="archive__item">
+<h3 class="archive__item-title"><a href="{{ paper.url | relative_url }}">{{ paper.title | escape }}</a></h3>
+{% include publication-meta.html item=paper %}
+</article>
+{% endif %}
+{% endfor %}

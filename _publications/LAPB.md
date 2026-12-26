@@ -1,11 +1,15 @@
 ---
-title: "Feddip: Federated learning with extreme dynamic pruning and incremental regularization"
+title: "FedDIP: Federated Learning with Extreme Dynamic Pruning and Incremental Regularization"
 collection: publications
 permalink: /publication/LAPB
-excerpt: ' '
 date: 2023-12-01
-venue: '2023 IEEE International Conference on Data Mining (ICDM)'
-paperurl: 'https://ieeexplore.ieee.org/abstract/document/10415734'
-citation: 'Long, Q., Anagnostopoulos, C., Parambath, S. P., & Bi, D. (2023). Feddip: Federated learning with extreme dynamic pruning and incremental regularization. In 2023 IEEE International Conference on Data Mining (ICDM) (pp. 1187-1192).'
+authors: "Long, Q., Anagnostopoulos, C., Parambath, S. P., & Bi, D."
+venue: "Proceedings of the IEEE International Conference on Data Mining (ICDM)"
+details: "1187–1192"
+doi: "10.1109/ICDM58522.2023.00146"
+source_url: "https://ieeexplore.ieee.org/abstract/document/10415734"
+source_label: "IEEE Xplore"
+arxiv: "2309.06805"
 ---
-[Download paper here](https://ieeexplore.ieee.org/abstract/document/10415734)
+
+FedDIP combines dynamic pruning, error feedback and incremental regularization to reduce the number of parameters exchanged during federated learning. We analyze convergence and evaluate the trade-off between communication costs and predictive accuracy.

@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Dr. Daning Bi"
 title_separator          : "-"
 name                     : &name "Dr. Daning Bi"
-description              : &description "Assistant Professor at Hunan University"
+description              : &description "Associate Professor at Hunan University"
 url                      : https://bidaning.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "bidaning.github.io"
@@ -82,12 +82,12 @@ analytics:
 author:
   name             : "Dr. Daning Bi"
   avatar           : "profile.png"
-  bio              : "Assistant Professor at Hunan University"
+  bio              : "Associate Professor at Hunan University"
   location         : "Changsha, China"
   employer         :
   pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : # "http://yourfullgooglescholarurl.com"
-  email            : "daningbi#hnu.edu.cn"
+  email            : "daningbi@hnu.edu.cn"
   researchgate     : "https://www.researchgate.net/profile/Daning-Bi"
   uri              :
   bitbucket        :
