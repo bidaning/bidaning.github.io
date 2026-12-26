@@ -4,6 +4,7 @@ collection: publications
 permalink: /publication/ZYXB
 date: 2026-11-01
 authors: "Zhang, N., Yang, J., Xie, Z., & Bi, D."
+corresponding_author: "Bi, D."
 venue: "Annals of Actuarial Science"
 details: "20(3), 590–614"
 doi: "10.1017/S1748499526100372"

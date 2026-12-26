@@ -5,6 +5,7 @@ collection: publications
 permalink: /publication/BZXH
 date: 2025-08-01
 authors: "Bi, D., Zhao, X., Xiao, J., & He, L."
+corresponding_author: "He, L."
 venue: "Macroeconomics"
 details: "No. 8, 88–106"
 doi: "10.16304/j.cnki.11-3952/f.2025.08.003"

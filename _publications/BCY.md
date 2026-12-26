@@ -4,6 +4,7 @@ collection: publications
 permalink: /publication/BCY
 date: 2025-10-01
 authors: "Bi, D., Chang, L., & Yang, Y."
+corresponding_author: "Chang, L."
 venue: "Economics Letters"
 details: "256, 112611"
 doi: "10.1016/j.econlet.2025.112611"

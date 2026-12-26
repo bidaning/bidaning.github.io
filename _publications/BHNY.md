@@ -4,6 +4,7 @@ collection: publications
 permalink: /publication/BHNY
 status: accepted
 authors: "Bi, D., Han, X., Nie, A., & Yang, Y."
+corresponding_author: "Han, X."
 venue: "Journal of Business & Economic Statistics"
 arxiv: "2201.03181"
 ---

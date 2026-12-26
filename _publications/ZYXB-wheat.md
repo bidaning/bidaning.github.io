@@ -5,6 +5,7 @@ collection: publications
 permalink: /publication/ZYXB-wheat
 date: 2026-05-01
 authors: "Zhang, N., Yang, J., Xie, Z., & Bi, D."
+corresponding_author: "Bi, D."
 venue: "Insurance Studies"
 details: "No. 5, 59–73"
 doi: "10.13497/j.cnki.is.2026.05.004"

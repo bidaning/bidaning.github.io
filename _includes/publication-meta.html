@@ -1,4 +1,4 @@
-<p>{{ include.item.authors | escape }}<br>
+<p>{% include publication-authors.html item=include.item %}<br>
 {% if include.item.status == "accepted" %}Accepted by {% endif %}<em>{{ include.item.venue | escape }}</em>{% if include.item.details %}, {{ include.item.details }}{% endif %}{% if include.item.status != "accepted" %} ({{ include.item.date | date: "%Y" }}){% endif %}{% if include.item.title_zh %} · In Chinese{% endif %}<br>
 {% if include.item.doi %}<a href="https://doi.org/{{ include.item.doi }}">DOI</a>{% endif %}
 {% if include.item.source_url %} · <a href="{{ include.item.source_url }}">{{ include.item.source_label | escape }}</a>{% endif %}

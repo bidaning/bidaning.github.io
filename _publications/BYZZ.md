@@ -5,6 +5,7 @@ collection: publications
 permalink: /publication/BYZZ
 date: 2025-07-01
 authors: "Bi, D., Ye, D., Zhang, J., & Zhang, L."
+corresponding_author: "Zhang, L."
 venue: "Insurance Studies"
 details: "No. 7, 42–58"
 doi: "10.13497/j.cnki.is.2025.07.004"

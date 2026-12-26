@@ -4,6 +4,7 @@ collection: publications
 permalink: /publication/BSYZ
 date: 2026-12-01
 authors: "Bi, D., Shang, H. L., Yang, Y., & Zhu, H."
+corresponding_author: "Bi, D."
 venue: "Journal of Statistical Planning and Inference"
 details: "245, 106402"
 doi: "10.1016/j.jspi.2026.106402"

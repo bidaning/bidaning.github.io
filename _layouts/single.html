@@ -40,6 +40,7 @@ layout: default
           <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif page.collection == 'publications' and page.authors %}
           {% include publication-meta.html item=page %}
+          {% if page.corresponding_author %}<p><small><sup>*</sup> Corresponding author</small></p>{% endif %}
           {% if page.title_zh %}<p lang="zh-Hans">{{ page.title_zh | escape }}</p>{% endif %}
         {% elsif page.venue and page.date %}
           <p>Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
@@ -62,7 +63,7 @@ layout: default
         {% if page.collection == 'publications' and page.authors %}
           <details>
             <summary>Recommended citation</summary>
-            <p>{{ page.authors | escape }} ({% if page.status == 'accepted' %}accepted{% else %}{{ page.date | date: "%Y" }}{% endif %}).
+            <p>{% include publication-authors.html item=page citation=true %} ({% if page.status == 'accepted' %}accepted{% else %}{{ page.date | date: "%Y" }}{% endif %}).
             {{ page.title | escape }}. <em>{{ page.venue | escape }}</em>{% if page.details %}, {{ page.details }}{% endif %}{% if page.title_zh %} (in Chinese){% endif %}.
             {% if page.doi %}<a href="https://doi.org/{{ page.doi }}">https://doi.org/{{ page.doi }}</a>{% endif %}</p>
           </details>

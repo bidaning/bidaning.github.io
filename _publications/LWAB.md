@@ -4,6 +4,7 @@ collection: publications
 permalink: /publication/LWAB
 date: 2025-10-01
 authors: "Long, Q., Wang, Q., Anagnostopoulos, C., & Bi, D."
+corresponding_author: "Bi, D."
 venue: "IEEE Transactions on Neural Networks and Learning Systems"
 details: "36(10), 19160–19174"
 doi: "10.1109/TNNLS.2025.3580277"
